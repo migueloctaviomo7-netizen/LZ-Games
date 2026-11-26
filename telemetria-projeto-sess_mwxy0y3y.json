@@ -1,0 +1,4475 @@
+{
+  "schema": "BuscaWeb-Site-Telemetry",
+  "exportedAt": "2026-11-26T19:28:15.321Z",
+  "seoMeta": {
+    "title": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora",
+    "metaDescription": "Descrição clara do seu projeto (ex: academia, jogos, ação humanitária ou educação). Saiba como participar hoje mesmo.",
+    "canonical": "https://github.com/migueloctaviomo7-netizen/LZ-Games",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 5,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 212
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "page_view",
+      "timestamp": 1795717541825,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Nome do Projeto | Tema Principal — Cidade/UF"
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "time_on_section",
+      "timestamp": 1795717541928,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "time_on_section",
+      "timestamp": 1795717542804,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 87.5,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "scroll",
+      "timestamp": 1795717542837,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 268.75,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "time_on_section",
+      "timestamp": 1795717542893,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 608.9285888671875,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "scroll",
+      "timestamp": 1795717543276,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1060.7142333984375,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxvuz0b",
+      "tipo": "exit",
+      "timestamp": 1795717545370,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1060.7142333984375,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "page_view",
+      "timestamp": 1795720328191,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720328344,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720330113,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 56.25,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720332502,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 233.0357208251953,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720333419,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 265.1785583496094,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "scroll",
+      "timestamp": 1795720333952,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 777.6785888671875,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "scroll",
+      "timestamp": 1795720334335,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1032.142822265625,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720335135,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 836.6071166992188,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720335519,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 570.5357055664062,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720335919,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 219.64285278320312,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "click",
+      "timestamp": 1795720337450,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 134.82142639160156,
+      "dados": {
+        "x": 992,
+        "y": 479,
+        "scrollY": 134.82142639160156
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "click",
+      "timestamp": 1795720340996,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 725,
+        "y": 169,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "click",
+      "timestamp": 1795720342627,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1110,
+        "y": 241,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720345029,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 48.21428680419922,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 9
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "click",
+      "timestamp": 1795720349098,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 500,
+      "dados": {
+        "x": 1024,
+        "y": 489,
+        "scrollY": 500
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720349395,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 563.3928833007812,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 4
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720351379,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 901.7857055664062,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720351485,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 549.1071166992188,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "time_on_section",
+      "timestamp": 1795720351885,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 559.8214111328125,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "click",
+      "timestamp": 1795720354130,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 934.8214111328125,
+      "dados": {
+        "x": 1245,
+        "y": 283,
+        "scrollY": 934.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxiozi",
+      "tipo": "exit",
+      "timestamp": 1795720374461,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "duracao_total_s": 46,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxjoqx",
+      "tipo": "page_view",
+      "timestamp": 1795720374538,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxjoqx",
+      "tipo": "exit",
+      "timestamp": 1795720384676,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxjwml",
+      "tipo": "page_view",
+      "timestamp": 1795720384751,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxjwml",
+      "tipo": "exit",
+      "timestamp": 1795720385894,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 974.1071166992188,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxjxjd",
+      "tipo": "page_view",
+      "timestamp": 1795720385930,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 974.1071166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxjxjd",
+      "tipo": "exit",
+      "timestamp": 1795720392548,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 974.1071166992188,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxk2qi",
+      "tipo": "page_view",
+      "timestamp": 1795720392666,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 736.6071166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxk2qi",
+      "tipo": "exit",
+      "timestamp": 1795720405375,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 736.6071166992188,
+      "dados": {
+        "duracao_total_s": 13,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxkckl",
+      "tipo": "page_view",
+      "timestamp": 1795720405414,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 683.9285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxkckl",
+      "tipo": "exit",
+      "timestamp": 1795720422191,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 683.9285888671875,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxkpji",
+      "tipo": "page_view",
+      "timestamp": 1795720422222,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxkpji",
+      "tipo": "exit",
+      "timestamp": 1795720431690,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxkwvb",
+      "tipo": "page_view",
+      "timestamp": 1795720431719,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxkwvb",
+      "tipo": "exit",
+      "timestamp": 1795720433606,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxkyce",
+      "tipo": "page_view",
+      "timestamp": 1795720433630,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxkyce",
+      "tipo": "exit",
+      "timestamp": 1795720439359,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxl2sa",
+      "tipo": "page_view",
+      "timestamp": 1795720439386,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxl2sa",
+      "tipo": "exit",
+      "timestamp": 1795720443722,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxl65h",
+      "tipo": "page_view",
+      "timestamp": 1795720443749,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxl65h",
+      "tipo": "exit",
+      "timestamp": 1795720452857,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxld7c",
+      "tipo": "page_view",
+      "timestamp": 1795720452888,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxld7c",
+      "tipo": "exit",
+      "timestamp": 1795720470059,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1007.1428833007812,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxlqh6",
+      "tipo": "page_view",
+      "timestamp": 1795720470091,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 743.75,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxlqh6",
+      "tipo": "exit",
+      "timestamp": 1795720477137,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 743.75,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxlvxq",
+      "tipo": "page_view",
+      "timestamp": 1795720477167,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 691.0714111328125,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxlvxq",
+      "tipo": "exit",
+      "timestamp": 1795720480270,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 691.0714111328125,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxlycn",
+      "tipo": "page_view",
+      "timestamp": 1795720480295,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxlycn",
+      "tipo": "exit",
+      "timestamp": 1795720485403,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxm2bd",
+      "tipo": "page_view",
+      "timestamp": 1795720485434,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxm2bd",
+      "tipo": "exit",
+      "timestamp": 1795720493853,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxm8u2",
+      "tipo": "page_view",
+      "timestamp": 1795720493882,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxm8u2",
+      "tipo": "exit",
+      "timestamp": 1795720501803,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxmeyv",
+      "tipo": "page_view",
+      "timestamp": 1795720501831,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxmeyv",
+      "tipo": "exit",
+      "timestamp": 1795720518401,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 17,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxmrs1",
+      "tipo": "page_view",
+      "timestamp": 1795720518433,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxmrs1",
+      "tipo": "exit",
+      "timestamp": 1795720532038,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 14,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxn2be",
+      "tipo": "page_view",
+      "timestamp": 1795720532092,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxn2be",
+      "tipo": "exit",
+      "timestamp": 1795720545601,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 14,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxncrj",
+      "tipo": "page_view",
+      "timestamp": 1795720545631,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxncrj",
+      "tipo": "exit",
+      "timestamp": 1795720547551,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxne9w",
+      "tipo": "page_view",
+      "timestamp": 1795720547589,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxne9w",
+      "tipo": "exit",
+      "timestamp": 1795720550950,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxngvz",
+      "tipo": "page_view",
+      "timestamp": 1795720550975,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxngvz",
+      "tipo": "exit",
+      "timestamp": 1795720554734,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxnjtc",
+      "tipo": "page_view",
+      "timestamp": 1795720554769,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxnjtc",
+      "tipo": "exit",
+      "timestamp": 1795720562298,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 8,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxnpna",
+      "tipo": "page_view",
+      "timestamp": 1795720562326,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxnpna",
+      "tipo": "exit",
+      "timestamp": 1795720576849,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 15,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxo0vj",
+      "tipo": "page_view",
+      "timestamp": 1795720576879,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxo0vj",
+      "tipo": "exit",
+      "timestamp": 1795720582096,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxo4xb",
+      "tipo": "page_view",
+      "timestamp": 1795720582127,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxo4xb",
+      "tipo": "exit",
+      "timestamp": 1795720595864,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1014.2857055664062,
+      "dados": {
+        "duracao_total_s": 14,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxofjp",
+      "tipo": "page_view",
+      "timestamp": 1795720595893,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 750.8928833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "page_view",
+      "timestamp": 1795720605128,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "time_on_section",
+      "timestamp": 1795720605240,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720607219,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 707,
+        "y": 177,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720607539,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 700,
+        "y": 187,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720607706,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 700,
+        "y": 188,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720609531,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1013,
+        "y": 228,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720610058,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1023,
+        "y": 279,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "time_on_section",
+      "timestamp": 1795720610524,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 50.89285659790039,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 5
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720612394,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 429,
+        "y": 478,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720615090,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 786,
+        "y": 509,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720616850,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 1216,
+        "y": 538,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720617098,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 1216,
+        "y": 538,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720617250,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 1216,
+        "y": 538,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720620307,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 100,
+      "dados": {
+        "x": 1232,
+        "y": 553,
+        "scrollY": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "time_on_section",
+      "timestamp": 1795720621446,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 37.5,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 11
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "scroll",
+      "timestamp": 1795720622568,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 515.1785888671875,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "time_on_section",
+      "timestamp": 1795720622585,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600.8928833007812,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720624747,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600,
+      "dados": {
+        "x": 769,
+        "y": 209,
+        "scrollY": 600
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720626066,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600,
+      "dados": {
+        "x": 873,
+        "y": 255,
+        "scrollY": 600
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720626810,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600,
+      "dados": {
+        "x": 942,
+        "y": 324,
+        "scrollY": 600
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720630746,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 700,
+      "dados": {
+        "x": 1066,
+        "y": 295,
+        "scrollY": 700
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "scroll",
+      "timestamp": 1795720632068,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 780.3571166992188,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720633530,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 749,
+        "y": 458,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720633963,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 790,
+        "y": 455,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720634227,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 775,
+        "y": 480,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720634228,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 775,
+        "y": 480,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720634690,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 775,
+        "y": 442,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxomo7",
+      "tipo": "click",
+      "timestamp": 1795720637779,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "x": 446,
+        "y": 579,
+        "scrollY": 1000
+      }
+    },
+    {
+      "sessao": "sess_mwxxofjp",
+      "tipo": "exit",
+      "timestamp": 1795720653098,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 750.8928833007812,
+      "dados": {
+        "duracao_total_s": 57,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxpnpt",
+      "tipo": "page_view",
+      "timestamp": 1795720653138,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 698.2142944335938,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxpnpq",
+      "tipo": "exit",
+      "timestamp": 1795720658494,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxprw5",
+      "tipo": "page_view",
+      "timestamp": 1795720658549,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxprw5",
+      "tipo": "exit",
+      "timestamp": 1795720667843,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 9,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxpz3n",
+      "tipo": "page_view",
+      "timestamp": 1795720667892,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxpz49",
+      "tipo": "page_view",
+      "timestamp": 1795720667913,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxpz49",
+      "tipo": "exit",
+      "timestamp": 1795720671998,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxq2az",
+      "tipo": "page_view",
+      "timestamp": 1795720672044,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxq2aw",
+      "tipo": "exit",
+      "timestamp": 1795720679009,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxq7pg",
+      "tipo": "page_view",
+      "timestamp": 1795720679045,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxq7p7",
+      "tipo": "exit",
+      "timestamp": 1795720682326,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqa9m",
+      "tipo": "page_view",
+      "timestamp": 1795720682363,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqa9m",
+      "tipo": "exit",
+      "timestamp": 1795720683871,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqbhc",
+      "tipo": "page_view",
+      "timestamp": 1795720683937,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqbha",
+      "tipo": "exit",
+      "timestamp": 1795720687692,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqeei",
+      "tipo": "page_view",
+      "timestamp": 1795720687722,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqeet",
+      "tipo": "page_view",
+      "timestamp": 1795720687733,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqeei",
+      "tipo": "exit",
+      "timestamp": 1795720692492,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqi3w",
+      "tipo": "page_view",
+      "timestamp": 1795720692525,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqi3t",
+      "tipo": "exit",
+      "timestamp": 1795720697678,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqm49",
+      "tipo": "page_view",
+      "timestamp": 1795720697722,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqm5z",
+      "tipo": "page_view",
+      "timestamp": 1795720697784,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqm5z",
+      "tipo": "exit",
+      "timestamp": 1795720699076,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqn6i",
+      "tipo": "page_view",
+      "timestamp": 1795720699098,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqn6s",
+      "tipo": "page_view",
+      "timestamp": 1795720699109,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqn6i",
+      "tipo": "exit",
+      "timestamp": 1795720700442,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqo9j",
+      "tipo": "page_view",
+      "timestamp": 1795720700503,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqo9j",
+      "tipo": "exit",
+      "timestamp": 1795720701942,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqped",
+      "tipo": "page_view",
+      "timestamp": 1795720701974,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxqped",
+      "tipo": "exit",
+      "timestamp": 1795720708544,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "duracao_total_s": 7,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxquhs",
+      "tipo": "page_view",
+      "timestamp": 1795720708577,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1021.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxquhr",
+      "tipo": "exit",
+      "timestamp": 1795720709607,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqvbb",
+      "tipo": "page_view",
+      "timestamp": 1795720709641,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "page_view",
+      "timestamp": 1795720727335,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "time_on_section",
+      "timestamp": 1795720727436,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxqvbb",
+      "tipo": "exit",
+      "timestamp": 1795720728642,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1000,
+      "dados": {
+        "duracao_total_s": 19,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "time_on_section",
+      "timestamp": 1795720729312,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 52.67856979370117,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "scroll",
+      "timestamp": 1795720729529,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 516.0714111328125,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "time_on_section",
+      "timestamp": 1795720729562,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 574.1071166992188,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "scroll",
+      "timestamp": 1795720730179,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 777.6785888671875,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720730939,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 713,
+        "y": 458,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720731882,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 636,
+        "y": 528,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "form_start",
+      "timestamp": 1795720735211,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720735212,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 604,
+        "y": 519,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720735546,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 675,
+        "y": 645,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720736026,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 663,
+        "y": 543,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720736380,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 604,
+        "y": 519,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720737058,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 900,
+      "dados": {
+        "x": 664,
+        "y": 631,
+        "scrollY": 900
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "scroll",
+      "timestamp": 1795720737912,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1030.357177734375,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720738402,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "x": 655,
+        "y": 450,
+        "scrollY": 1034.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720738403,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "x": 655,
+        "y": 450,
+        "scrollY": 1034.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720738634,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "x": 659,
+        "y": 470,
+        "scrollY": 1034.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720739090,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "x": 682,
+        "y": 513,
+        "scrollY": 1034.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "click",
+      "timestamp": 1795720739523,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "x": 707,
+        "y": 499,
+        "scrollY": 1034.8214111328125
+      }
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "form_abandon",
+      "timestamp": 1795720760591,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mwxxr8yu",
+      "tipo": "exit",
+      "timestamp": 1795720760592,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1034.8214111328125,
+      "dados": {
+        "duracao_total_s": 33,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxrynt",
+      "tipo": "page_view",
+      "timestamp": 1795720760633,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxrynq",
+      "tipo": "exit",
+      "timestamp": 1795720775388,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "duracao_total_s": 15,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsa38",
+      "tipo": "page_view",
+      "timestamp": 1795720775455,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsa38",
+      "tipo": "exit",
+      "timestamp": 1795720777649,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsbte",
+      "tipo": "page_view",
+      "timestamp": 1795720777682,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsbte",
+      "tipo": "exit",
+      "timestamp": 1795720779603,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsdbk",
+      "tipo": "page_view",
+      "timestamp": 1795720779632,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsdbw",
+      "tipo": "page_view",
+      "timestamp": 1795720779644,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsdbk",
+      "tipo": "exit",
+      "timestamp": 1795720780888,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "duracao_total_s": 1,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsebn",
+      "tipo": "page_view",
+      "timestamp": 1795720780932,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsebf",
+      "tipo": "exit",
+      "timestamp": 1795720783585,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsge7",
+      "tipo": "page_view",
+      "timestamp": 1795720783615,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsgei",
+      "tipo": "page_view",
+      "timestamp": 1795720783627,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsge7",
+      "tipo": "exit",
+      "timestamp": 1795720788136,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsjwt",
+      "tipo": "page_view",
+      "timestamp": 1795720788174,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsjwq",
+      "tipo": "exit",
+      "timestamp": 1795720790402,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxslnl",
+      "tipo": "page_view",
+      "timestamp": 1795720790433,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxslnk",
+      "tipo": "exit",
+      "timestamp": 1795720794169,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 724.1071166992188,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsok7",
+      "tipo": "page_view",
+      "timestamp": 1795720794199,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "page_view",
+      "timestamp": 1795720798411,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720798513,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsok7",
+      "tipo": "time_on_section",
+      "timestamp": 1795720799476,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsok7",
+      "tipo": "exit",
+      "timestamp": 1795720799826,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 70
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720800202,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 48.21428680419922,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720800324,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 567.8571166992188,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "scroll",
+      "timestamp": 1795720800742,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 713.3928833007812,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "scroll",
+      "timestamp": 1795720800891,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 950.8928833007812,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720801620,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 690,
+        "y": 492,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "form_start",
+      "timestamp": 1795720802331,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720802333,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 604,
+        "y": 464,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720803234,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 657,
+        "y": 596,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "cta_click",
+      "timestamp": 1795720805386,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 564,
+        "y": 669
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720805387,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 564,
+        "y": 669,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720806466,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 725,
+        "y": 313,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720809066,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 668,
+        "y": 395,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "cta_click",
+      "timestamp": 1795720811682,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 757,
+        "y": 691
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720811683,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 757,
+        "y": 691,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "cta_click",
+      "timestamp": 1795720813361,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 774,
+        "y": 685
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720813363,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 774,
+        "y": 685,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "cta_click",
+      "timestamp": 1795720814202,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 774,
+        "y": 685
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720814203,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 774,
+        "y": 685,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "cta_click",
+      "timestamp": 1795720814594,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 774,
+        "y": 685
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720814595,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 954.4642944335938,
+      "dados": {
+        "x": 774,
+        "y": 685,
+        "scrollY": 954.4642944335938
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720815734,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 908.9285888671875,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 15
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720815824,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 573.2142944335938,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "time_on_section",
+      "timestamp": 1795720816041,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 240.17857360839844,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720818250,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 413,
+        "y": 258,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsrt5",
+      "tipo": "click",
+      "timestamp": 1795720840161,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 623,
+        "y": 154,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxsok5",
+      "tipo": "exit",
+      "timestamp": 1795720852483,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 671.4285888671875,
+      "dados": {
+        "duracao_total_s": 58,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxtxk5",
+      "tipo": "page_view",
+      "timestamp": 1795720852519,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 1047.3214111328125,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxtxk1",
+      "tipo": "exit",
+      "timestamp": 1795720857415,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxu1d9",
+      "tipo": "page_view",
+      "timestamp": 1795720857454,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxu1d9",
+      "tipo": "exit",
+      "timestamp": 1795720860682,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxu3vs",
+      "tipo": "page_view",
+      "timestamp": 1795720860713,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 626.7857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxu3vs",
+      "tipo": "exit",
+      "timestamp": 1795720866249,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 626.7857055664062,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxu877",
+      "tipo": "page_view",
+      "timestamp": 1795720866307,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 867.8571166992188,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxu874",
+      "tipo": "exit",
+      "timestamp": 1795720876264,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 10,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxufws",
+      "tipo": "page_view",
+      "timestamp": 1795720876300,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxufwn",
+      "tipo": "exit",
+      "timestamp": 1795720878364,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 652.6785888671875,
+      "dados": {
+        "duracao_total_s": 2,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxuhj5",
+      "tipo": "page_view",
+      "timestamp": 1795720878401,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600.8928833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxuhj1",
+      "tipo": "exit",
+      "timestamp": 1795720893146,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 15,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxusxm",
+      "tipo": "page_view",
+      "timestamp": 1795720893178,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxusxm",
+      "tipo": "exit",
+      "timestamp": 1795720897874,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxuwnb",
+      "tipo": "page_view",
+      "timestamp": 1795720897993,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 651.7857055664062,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxuwnb",
+      "tipo": "exit",
+      "timestamp": 1795720902466,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 651.7857055664062,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv04r",
+      "tipo": "page_view",
+      "timestamp": 1795720902508,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxv04r",
+      "tipo": "exit",
+      "timestamp": 1795720908063,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 600,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gl",
+      "tipo": "page_view",
+      "timestamp": 1795720908118,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "page_view",
+      "timestamp": 1795720910240,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720910342,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720910344,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gl",
+      "tipo": "scroll",
+      "timestamp": 1795720927613,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gl",
+      "tipo": "exit",
+      "timestamp": 1795720927763,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "duracao_total_s": 20,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gf",
+      "tipo": "time_on_section",
+      "timestamp": 1795720928694,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gf",
+      "tipo": "time_on_section",
+      "timestamp": 1795720928698,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv4gf",
+      "tipo": "exit",
+      "timestamp": 1795720928756,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 21,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720930061,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 476.78570556640625,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 20
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "scroll",
+      "timestamp": 1795720930150,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720932050,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 831.25,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720932684,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 850,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720975986,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 799,
+        "y": 333,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "form_start",
+      "timestamp": 1795720976866,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720977450,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 648,
+        "y": 386,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720979722,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 533,
+        "y": 600,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720981601,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 572,
+        "y": 616,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720983681,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 716,
+        "y": 688
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720983683,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 716,
+        "y": 688,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720987410,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 860,
+        "y": 673
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720987412,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 860,
+        "y": 673,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720988242,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 860,
+        "y": 673
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720988243,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 860,
+        "y": 673,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720988666,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora\n                           ",
+        "x": 860,
+        "y": 673
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720988667,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 882.1428833007812,
+      "dados": {
+        "x": 860,
+        "y": 673,
+        "scrollY": 882.1428833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720990164,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 487.5,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720990914,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 482.1428527832031,
+      "dados": {
+        "track": "nav-conteudo",
+        "texto": "Sobre / Guia",
+        "x": 1140,
+        "y": 47
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720990915,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 482.1428527832031,
+      "dados": {
+        "x": 1140,
+        "y": 47,
+        "scrollY": 482.1428527832031
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720990959,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 528.5714111328125,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "cta_click",
+      "timestamp": 1795720991698,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 650.8928833007812,
+      "dados": {
+        "track": "nav-destaques",
+        "texto": "Destaques",
+        "x": 1062,
+        "y": 30
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "click",
+      "timestamp": 1795720991699,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 650.8928833007812,
+      "dados": {
+        "x": 1062,
+        "y": 30,
+        "scrollY": 650.8928833007812
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "time_on_section",
+      "timestamp": 1795720992681,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 196.42857360839844,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxxv63i",
+      "tipo": "exit",
+      "timestamp": 1795721152116,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 242,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxy0crl",
+      "tipo": "page_view",
+      "timestamp": 1795721152162,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxy0mcb",
+      "tipo": "page_view",
+      "timestamp": 1795721164575,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxy0mcb",
+      "tipo": "time_on_section",
+      "timestamp": 1795721164684,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy0mcb",
+      "tipo": "time_on_section",
+      "timestamp": 1795721164686,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy0mcb",
+      "tipo": "exit",
+      "timestamp": 1795721176950,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 12,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy0vxv",
+      "tipo": "page_view",
+      "timestamp": 1795721177012,
+      "url": "http://127.0.0.1:5500/index.html#destaques",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxy0vxu",
+      "tipo": "exit",
+      "timestamp": 1795721179780,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 3,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "page_view",
+      "timestamp": 1795721179823,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "page_view",
+      "timestamp": 1795721184976,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "LZ-Games| Loja de jogos online — Cidade/Juiz de Fora"
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721185093,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721185094,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "cta_click",
+      "timestamp": 1795721191202,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "track": "cta-hero",
+        "texto": "Quero Participar →",
+        "x": 389,
+        "y": 240
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "click",
+      "timestamp": 1795721191203,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 389,
+        "y": 240,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721191345,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 473.21429443359375,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 6
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "scroll",
+      "timestamp": 1795721191662,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 878.5714111328125,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721192179,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 830.3571166992188,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721192285,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 486.6071472167969,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721192535,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 195.5357208251953,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "cta_click",
+      "timestamp": 1795721193425,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "track": "cta-saiba-mais",
+        "texto": "Saiba Mais",
+        "x": 575,
+        "y": 267
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "click",
+      "timestamp": 1795721193426,
+      "url": "http://127.0.0.1:5500/index.html#contato",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 575,
+        "y": 267,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721193545,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 289.28570556640625,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "time_on_section",
+      "timestamp": 1795721264632,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "time_on_section",
+      "timestamp": 1795721264636,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721273209,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 494.6428527832031,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 80
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721273280,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 184.82142639160156,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721275540,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 213.39285278320312,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721282596,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 435.71429443359375,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 7
+      }
+    },
+    {
+      "sessao": "sess_mwxy1233",
+      "tipo": "time_on_section",
+      "timestamp": 1795721285561,
+      "url": "http://127.0.0.1:5500/index.html#conteudo",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 216.9642791748047,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 3
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "time_on_section",
+      "timestamp": 1795721290229,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 450.8928527832031,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 26
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "scroll",
+      "timestamp": 1795721290345,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 665.1785888671875,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxy0y3y",
+      "tipo": "click",
+      "timestamp": 1795721294438,
+      "url": "http://127.0.0.1:5500/index.html",
+      "viewport": {
+        "w": 1715,
+        "h": 836
+      },
+      "scrollY": 700,
+      "dados": {
+        "x": 1266,
+        "y": 465,
+        "scrollY": 700
+      }
+    }
+  ]
+}
